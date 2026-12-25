@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1220">
+  <meta name="description" content="Reinvika – spill med oss på Roblox og bli med i fellesskapet på Discord.">
+  <title>Reinvika</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#hjem" aria-label="Reinvika hjem">
+      <img class="brand-logo" src="https://cdn.discordapp.com/icons/1203814574923583489/5f591597994e8475b19d7bc15c71bcd8.webp?size=1024" alt="Reinvika-logo">
+      <span>REINVIKA</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Åpne meny" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav-links" id="navLinks">
+      <a class="nav-link active" href="#hjem">Hjem</a>
+      <a class="nav-link" href="#om-spillet">Om spillet</a>
+      <a class="nav-link" href="#jobber">Jobber</a>
+      <a class="nav-link" href="https://docs.google.com/document/d/17pzAIpIeVkJODC5ghZZulUTBLoAwIPZz0WRDIkbtchc/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Regler ↗</a>
+      <a class="nav-discord" id="navDiscord" href="#" target="_blank" rel="noopener noreferrer">Discord</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="hjem">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> REINVIKA PÅ ROBLOX</p>
+        <h1>Velkommen til<br><span>Reinvika</span></h1>
+        <p class="hero-description">Bli med og spill i Reinvika. Her finner du informasjon om spillet, fellesskapet vårt og hvordan du kan bli en del av teamet.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" id="playButton" href="#" target="_blank" rel="noopener noreferrer">Spill på Roblox <span>↗</span></a>
+          <a class="button button-secondary" id="discordButton" href="#" target="_blank" rel="noopener noreferrer">Bli med på Discord <span>↗</span></a>
+        </div>
+      </div>
+      <aside class="hero-side">
+        <div class="side-heading">OM REINVIKA</div>
+        <h2>Spill sammen.<br>Ha det gøy.</h2>
+        <p>Følg med på nyheter, snakk med andre spillere og få med deg det som skjer i Reinvika.</p>
+        <div class="side-footer"><span class="status-dot"></span> Finn fellesskapet vårt på Discord</div>
+      </aside>
+    </section>
+
+
+    <section class="about-section section" id="om-spillet">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">BLI KJENT MED REINVIKA</p>
+          <h2>Om spillet</h2>
+        </div>
+      </div>
+      <div class="about-copy">
+        <p>Velkommen til Reinvika Kommune, et norsk rollespill satt i en fiktiv fylkeskommune i Norge. Her kan du utforske byen, starte en karriere og delta i realistisk skandinavisk rollespill sammen med andre spillere.</p>
+        <p>Reinvika er inspirert av norske lokalsamfunn. Du kan skape din egen historie, møte andre spillere og bli en del av ulike miljøer og etater. Enten du ønsker å jobbe innen nødetatene eller utforske andre muligheter i byen, er det rom for mange typer rollespill.</p>
+        <a class="about-game-link" href="https://www.roblox.com/games/15394759732/Reinvika-Kommune" target="_blank" rel="noopener noreferrer">Les mer og spill på Roblox ↗</a>
+      </div>
+      <div class="game-gallery-heading">
+        <div>
+          <p class="eyebrow">BILDER FRA ROBLOX</p>
+          <h3>Se Reinvika i spillet</h3>
+        </div>
+      </div>
+      <div class="game-gallery" id="gameGallery">
+        <a class="game-gallery-item" href="images/reinvika-politi.webp" target="_blank" rel="noopener noreferrer">
+          <img src="images/reinvika-politi.webp" alt="Politirollespill i Reinvika med politibiler" loading="lazy">
+        </a>
+        <a class="game-gallery-item" href="images/reinvika-loomis.webp" target="_blank" rel="noopener noreferrer">
+          <img src="images/reinvika-loomis.webp" alt="Loomis-varebil utenfor SpareBank 1 i Reinvika" loading="lazy">
+        </a>
+        <a class="game-gallery-item" href="images/reinvika-natt.webp" target="_blank" rel="noopener noreferrer">
+          <img src="images/reinvika-natt.webp" alt="Politibil på nattlig oppdrag i Reinvika" loading="lazy">
+        </a>
+      </div>
+    </section>
+
+    <section class="stats-section section" aria-label="Reinvika statistikk">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">FAKTA</p>
+          <h2>Reinvika i tall</h2>
+        </div>
+      </div>
+      <div class="stats-grid">
+        <article class="stat-card">
+          <div class="stat-number" id="playersStat">—</div>
+          <div class="stat-label">Spiller nå</div>
+        </article>
+        <article class="stat-card">
+          <div class="stat-number" id="membersStat">—</div>
+          <div class="stat-label">Medlemmer i gruppen</div>
+        </article>
+        <article class="stat-card">
+          <div class="stat-number" id="visitsStat">—</div>
+          <div class="stat-label">Visits</div>
+        </article>
+      </div>
+      <p class="stats-note">Se også <a id="groupLink" href="#" target="_blank" rel="noopener noreferrer">Roblox-gruppen ↗</a>. Statistikken hentes automatisk fra Roblox og oppdateres hvert minutt.</p>
+    </section>
+
+    <section class="jobs-section section" id="jobber">
+      <div class="section-heading jobs-heading">
+        <div>
+          <p class="eyebrow">BLI MED PÅ LAGET</p>
+          <h2>Jobber</h2>
+        </div>
+        <p class="section-intro">Har du lyst til å hjelpe til med Reinvika? Se hvilke stillinger vi søker folk til.</p>
+      </div>
+      <div class="jobs-grid" id="jobsGrid"></div>
+      <div class="jobs-bottom">
+        <span>Spørsmål om jobb eller søknad?</span>
+        <a id="generalApplication" href="#" target="_blank" rel="noopener noreferrer">Kontakt oss på Discord ↗</a>
+      </div>
+    </section>
+
+    <section class="join-section section">
+      <div class="join-inner">
+        <div>
+          <p class="eyebrow">BLI MED</p>
+          <h2>Vi sees i Reinvika.</h2>
+          <p>Start Roblox-spillet eller bli med i Discord-serveren vår.</p>
+        </div>
+        <div class="hero-actions">
+          <a class="button button-primary" id="bottomPlay" href="#" target="_blank" rel="noopener noreferrer">Spill på Roblox ↗</a>
+          <a class="button button-secondary" id="bottomDiscord" href="#" target="_blank" rel="noopener noreferrer">Bli med på Discord ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#hjem"><img class="brand-logo" src="https://cdn.discordapp.com/icons/1203814574923583489/5f591597994e8475b19d7bc15c71bcd8.webp?size=1024" alt="Reinvika-logo"><span>REINVIKA</span></a>
+    <span>© <span id="year"></span> Reinvika</span>
+    <a href="https://docs.google.com/document/d/17pzAIpIeVkJODC5ghZZulUTBLoAwIPZz0WRDIkbtchc/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Regler ↗</a>
+  </footer>
+</body>
+</html>
